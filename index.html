@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Bookmarker</title>
+
+
+  <link href="https://fonts.googleapis.com/css2?family=Lobster&family=Quicksand:wght@300;400;600&display=swap" rel="stylesheet">
+
+ 
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <div class="wrap">
+    <div style="text-align:center">
+      <div class="logo">Bookmarker</div>
+    </div>
+
+    <div class="dotted"></div>
+
+    <div class="subtitle">
+      <span style="font-size:20px"></span>
+      <span>Bookmark your favorite sites</span>
+      <span style="font-size:20px"></span>
+    </div>
+
+    <div class="card">
+      <form id="bookmarkForm" autocomplete="off">
+        <div class="field">
+          <label for="siteName"> Site Name</label>
+          <input id="siteName" type="text" placeholder="Bookmark Name" required />
+        </div>
+
+        <div class="field">
+          <label for="siteUrl"> Site URL</label>
+          <input id="siteUrl" type="text" placeholder="Website URL (e.g. https://example.com)" required />
+        </div>
+
+        <div class="submit-row">
+          <button id="submitBtn" type="submit">Submit</button>
+        </div>
+      </form>
+
+      <div class="table-wrap">
+        <table id="bookmarksTable" aria-live="polite">
+          <thead>
+            <tr>
+              <th style="width:8%">Index</th>
+              <th style="width:60%">Website Name</th>
+              <th style="width:16%">Visit</th>
+              <th style="width:16%">Delete</th>
+            </tr>
+          </thead>
+          <tbody id="bookmarksList">
+          
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+
+  
+  <script src="index.js"></script>
+</body>
+</html>
